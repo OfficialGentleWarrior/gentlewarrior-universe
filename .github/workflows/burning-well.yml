@@ -51,6 +51,9 @@ jobs:
           mkdir -p _site/burning-well
           cp -R burning-well/dist/. _site/burning-well/
 
+      - name: Generate Our Impact Gallery Index
+        run: node our-impact/generate-gallery.cjs _site
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
