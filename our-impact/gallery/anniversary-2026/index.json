@@ -1,9 +1,19 @@
 {
   "event": "anniversary-2026",
-  "total": 0,
+  "total": 1,
   "albums": {
-    "all": [],
-    "event-highlights": [],
+    "all": [
+      {
+        "name": "founder.jpg",
+        "src": "our-impact/gallery/anniversary-2026/event-highlights/founder.jpg"
+      }
+    ],
+    "event-highlights": [
+      {
+        "name": "founder.jpg",
+        "src": "our-impact/gallery/anniversary-2026/event-highlights/founder.jpg"
+      }
+    ],
     "games-activities": [],
     "therapy-sponsorship-awarding": [],
     "community-moments": []
