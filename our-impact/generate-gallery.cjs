@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(process.argv[2] || '.');
 const base = path.join(root, 'our-impact', 'gallery', 'anniversary-2026');
-const categories = ['event-highlights', 'games-activities', 'therapy-sponsorship-awarding', 'community-moments'];
+const categories = ['event-highlights', 'games-activities', 'therapy-sponsorship-awarding', 'community-moments', 'event-materials-keepsakes'];
 const albums = {};
 for (const category of categories) {
   const folder = path.join(base, category);
