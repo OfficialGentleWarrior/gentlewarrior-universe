@@ -1689,7 +1689,7 @@ Listen on Spotify — Gentle Warrior (Official Theme Song)
     </section>
 
     <footer>
-      <div>Gentle Warrior • © 2026</div>
+      <div>Gentle Warrior • © <span class=copyright-year>2026</span><script>document.currentScript.previousElementSibling.textContent=new Date().getFullYear();</script></div>
       <div id="socials-container"></div>
 
       <p class="footer-disclaimer">
@@ -1761,7 +1761,7 @@ function openSection(tab){
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
     function openTabFromHash(){
-      const hash = (window.location.hash || '').toLowerCase();
+      const hash = (window.location.hash || '').toLowerCase(); if(hash === '#roadmap'){const roadmapBtn=document.querySelector('.tab-btn[data-tab=roadmap]');if(roadmapBtn)roadmapBtn.click();return;}
       if(hash === '#our-impact' || hash.startsWith('#our-impact/')){const impactBtn=document.querySelector('.tab-btn[data-tab=our-impact]');if(impactBtn){impactBtn.click();history.replaceState(null,'',hash);window.dispatchEvent(new Event('hashchange'));}return;}
 if(hash === '#gwar-labs'){
   const labsBtn = document.querySelector('.tab-btn[data-tab="gwar-labs"]');
@@ -1769,14 +1769,7 @@ if(hash === '#gwar-labs'){
   return;
 }
 
-if(hash === '#play' || hash === '#game'){
-        const gameTabBtn = document.querySelector('.tab-btn[data-tab="game"]');
-        if(gameTabBtn) gameTabBtn.click();
-        const gameSection = document.getElementById('game');
-        if(gameSection){
-          setTimeout(()=>gameSection.scrollIntoView({behavior:'smooth'}),80);
-        }
-      }
+if(hash === '#play' || hash === '#game'){const gameTabBtn=document.querySelector('.tab-btn[data-tab=game]');if(gameTabBtn)gameTabBtn.click();history.replaceState(null,document.title,hash);setTimeout(()=>{const destination=document.getElementById(hash==='#play'?'play':'game');if(destination)destination.scrollIntoView({behavior:'smooth',block:'start'});},150);}
     }
     window.addEventListener('load', openTabFromHash);
     window.addEventListener('hashchange', openTabFromHash);
