@@ -1,9 +1,9 @@
 # Gentle Warrior - Official Gaming Artwork Manifest
 
-Version: 1.0
-Date: December 17, 2026
-Phase: 1A.2 - Asset Verification and Optimization
-Status: Approved and technically verified
+Version: 1.1
+Date: December 18, 2026
+Phase: 1A.3 - Warrior Badges and Legacy Recognition
+Status: 24 approved and technically verified artwork assets. Badge functionality planned, not yet implemented.
 
 ## Asset Inventory
 
@@ -27,6 +27,12 @@ Status: Approved and technically verified
 | assets/gaming/ranks/rank-08-eternal-guardian.png | 512 x 512 | PNG | 318.72 | Warrior Rank 08 - Levels 90-99 |
 | assets/gaming/ranks/rank-09-gentle-warrior.png | 512 x 512 | PNG | 381.05 | Warrior Rank 09 - Levels 100+ |
 | assets/gaming/warrior-id/warrior-id-card.png | 1672 x 941 | PNG | 2197.92 | Dynamic Warrior ID template |
+| assets/gaming/badges/founding-guardian.png | 512 x 512 | PNG | 358.10 | Founding Guardian - Year 1 legacy recognition |
+| assets/gaming/badges/genesis-warrior.png | 512 x 512 | PNG | 333.60 | Genesis Warrior - Authorized early-access registration |
+| assets/gaming/badges/emerald-holder.png | 512 x 512 | PNG | 334.40 | Emerald Holder - Verified 100,000 GWAR holding |
+| assets/gaming/badges/flame-keeper.png | 512 x 512 | PNG | 329.21 | Flame Keeper - Verified eligible Burning Well participation |
+| assets/gaming/badges/guardian-of-hope.png | 512 x 512 | PNG | 340.05 | Guardian of Hope - Advocacy and community contribution |
+| assets/gaming/badges/guardian-of-generosity.png | 512 x 512 | PNG | 331.11 | Guardian of Generosity - Sponsor and donor recognition |
 
 ## Official Warrior Rank Progression
 
@@ -60,7 +66,7 @@ Status: Approved and technically verified
 - Streak mechanics, XP thresholds and reward amounts are not finalized.
 - Responsive layouts and dynamic overlay alignment require Phase 1B testing.
 
-## Optimization Record
+## Optimization Record - Phase 1A.2
 
 - Approved core assets: 18 of 18.
 - Original size: 32.85 MiB.
@@ -71,6 +77,61 @@ Status: Approved and technically verified
 - Master backups stored outside the repository.
 - Visual and technical verification completed.
 - Repository transfer verified using SHA-256.
+
+## Official Warrior Badges - Guardian Medallion Collection
+
+| Badge | Eligibility | Assignment | Validity |
+|---|---|---|---|
+| Founding Guardian | Verified original Year 1 pioneers and supporters | Manual admin approval | Permanent |
+| Genesis Warrior | Registration through authorized early access before public launch | Automatic | Permanent |
+| Emerald Holder | Minimum 100,000 GWAR in a verified linked Solana wallet | Automatic verification | Conditional |
+| Flame Keeper | At least one verified eligible Burning Well burn transaction | Automatic verification | Permanent |
+| Guardian of Hope | Verified meaningful CP awareness, advocacy or community contribution | Manual admin approval | Permanent |
+| Guardian of Generosity | Verified sponsor or donor contribution | Manual admin approval | Permanent |
+
+### Badge Governance
+
+- Warrior Badges are account-bound digital achievements, not NFTs.
+- Badges are non-transferable and non-tradable. Multiple badges may coexist on one Warrior Profile.
+- Permanent badges may be revoked by authorized administrators for fraud, error or invalid eligibility.
+- Emerald Holder becomes inactive below 100,000 GWAR and reactivates when verified eligibility is restored.
+- Wallet ownership must be verified through signed-message authentication. A wallet must not qualify multiple Warrior IDs.
+- Balance verification failures must not automatically revoke a badge. Mark verification pending and require fresh eligibility verification before granting conditional rewards.
+- Flame Keeper eligibility must be verified against authentic completed Burning Well transactions. Prevent duplicate transaction attribution.
+- Founding Guardian does not require token ownership or financial contribution. Eligibility is restricted to verified foundational supporters.
+- Badges do not increase Warrior Level or Warrior Rank. Rank remains earned through gameplay progression.
+- Future badge-based campaigns may offer recognition, cosmetic rewards or approved benefits. No financial reward is guaranteed.
+- All eligibility and reward decisions must be validated server-side with authorized administration and audit logs.
+
+### Early Access
+
+- Wave 1: Verified founding supporters.
+- Wave 2: Authorized selected community members, holders, sponsors and partners.
+- Wave 3: Public registration.
+- Early access uses authorized single-use invitations with configurable expiration.
+- Genesis Warrior eligibility closes when authorized early access ends.
+- Founding Guardian eligibility remains subject to manual historical verification.
+- Exact launch dates, invitation expiry periods, verification intervals and reward amounts remain unfinalized.
+
+### UI Guidelines
+
+- Guardian Medallions use circular emerald-and-gold frames to distinguish them from shield-shaped Warrior Rank Badges.
+- Recommended profile badge display: 64 px. Compact display: 32 px with accessible badge name or tooltip.
+- Achievement gallery display: 128-160 px.
+- Display inactive or pending badge status appropriately without misrepresenting current eligibility.
+
+## Optimization Record - Phase 1A.3
+
+- Approved Guardian Medallions: 6 of 6.
+- Total approved gaming artwork inventory: 24 of 24.
+- Master artwork: 1254 x 1254 transparent PNG.
+- Website artwork: 512 x 512 RGBA PNG.
+- Standardized spacing, conservative stray-pixel cleanup and preserved artwork proportions.
+- Visual contact sheet reviewed on dark and light backgrounds at multiple display sizes.
+- Technical verification and SHA-256 repository transfer: 6 of 6 passed.
+- Master backup: badges-master-20261218-204102.
+- Optimized preview: badges-optimized-preview-20261218-204610.
+- Master backups stored outside the repository.
 
 ## Development Restriction
 
