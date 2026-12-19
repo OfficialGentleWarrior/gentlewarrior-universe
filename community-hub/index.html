@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<meta name='theme-color' content='#071a15'>
+<title>Community Hub | Gentle Warrior</title>
+<link rel='stylesheet' href='./css/community-hub.css'>
+</head>
+<body>
+<header class='site-header'>
+<div class='header-inner'>
+<a class='brand' href='#overview'><span class='brand-name'>GENTLE WARRIOR</span><span class='brand-subtitle'>COMMUNITY HUB</span></a>
+<nav class='main-nav' aria-label='Community Hub navigation'>
+<a href='#overview' data-view-link='overview' aria-current='page'>Overview</a>
+<a href='#quests' data-view-link='quests'>Quests</a>
+<a href='#hall' data-view-link='hall'>Hall of Warriors</a>
+<a href='#profile' data-view-link='profile'>Warrior Profile</a>
+<a href='../gaming-hub/' data-view-link='gaming'>Gaming Hub</a>
+</nav>
+<button class='button button-gold' type='button' data-auth>Sign In</button>
+</div>
+</header>
+<main class='hub-container' id='main-content'>
+<section class='hub-view' id='overview' data-view='overview'>
+<div class='hero'>
+<img class='hero-art' src='../assets/gaming/community-hub/community-hub-hero.webp' alt=''>
+<div class='hero-content'>
+<p class='eyebrow'>GENTLE WARRIOR YEAR 2</p>
+<h1>Every Little Win Matters.</h1>
+<p class='hero-tagline'>Soft Heart. Strong Spirit.</p>
+<p class='hero-description'>Begin your Warrior journey, connect with the community, complete quests and discover the Gentle Warrior gaming ecosystem.</p>
+<button class='button button-gold' type='button' data-auth>Become a Warrior</button>
+</div>
+</div>
+<section class='section-block' aria-labelledby='community-stats-title'>
+<div class='section-heading'><h2 id='community-stats-title'>Our Community</h2><span class='muted'>Community data not connected</span></div>
+<div class='stats-grid'>
+<article class='stat-card'><span class='stat-label'>Registered Warriors</span><strong class='stat-value' id='registered-count'>—</strong></article>
+<article class='stat-card'><span class='stat-label'>Active Warriors</span><strong class='stat-value' id='active-count'>—</strong><small>Last 30 days</small></article>
+<article class='stat-card'><span class='stat-label'>Online Warriors</span><strong class='stat-value' id='online-count'>—</strong></article>
+</div>
+</section>
+<div class='dashboard-grid'>
+<section class='panel warrior-summary'>
+<div class='section-heading'><h2>Your Warrior Journey</h2><span class='status-label'>Guest</span></div>
+<div class='summary-identity'><img class='summary-avatar' src='../assets/gaming/avatars/default-warrior-avatar.png' alt='Default Warrior avatar'><div><h3>Welcome, future Warrior</h3><p>Create your Warrior account to unlock your personal profile and progression.</p></div></div>
+<div class='economy-grid'>
+<div class='economy-item'><img src='../assets/gaming/economy/warrior-xp.png' alt=''><span>Warrior XP<strong>—</strong></span></div>
+<div class='economy-item'><img src='../assets/gaming/economy/warrior-gems.png' alt=''><span>Warrior Gems<strong>—</strong></span></div>
+<div class='economy-item'><img src='../assets/gaming/economy/forge-credits.png' alt=''><span>Forge Credits<strong>—</strong></span></div>
+<div class='economy-item'><img src='../assets/gaming/progression/warrior-streak.png' alt=''><span>Warrior Streak<strong>—</strong></span></div>
+</div>
+<button class='button button-outline' type='button' data-auth>Get Started</button>
+</section>
+<section class='panel quick-actions'>
+<h2>Explore the Community</h2>
+<a class='action-card' href='#quests'><strong>Quests</strong><span>Discover your next adventure.</span></a>
+<a class='action-card' href='#hall'><strong>Hall of Warriors</strong><span>Explore community rankings.</span></a>
+<a class='action-card' href='#profile'><strong>Warrior Profile</strong><span>Discover your identity and collection.</span></a>
+<a class='action-card' href='../gaming-hub/'><strong>Gaming Hub</strong><span>Explore the Gentle Warrior games.</span></a>
+</section>
+</div>
+</section>
+<section class='hub-view' id='quests' data-view='quests' hidden>
+<a class='button button-outline back-link' href='#overview'>Back to Overview</a>
+<h1>Quests</h1><p class='quest-intro'>Complete meaningful activities and progress through your Warrior journey.</p>
+<div class='quest-tabs' aria-label='Quest categories'><button type='button' class='quest-tab' data-quest-tab='legacy' aria-pressed='true'>Legacy Quests</button><button type='button' class='quest-tab' data-quest-tab='daily' aria-pressed='false'>Daily Quests</button><button type='button' class='quest-tab' data-quest-tab='weekly' aria-pressed='false'>Weekly Quests</button><button type='button' class='quest-tab' data-quest-tab='epic' aria-pressed='false'>Epic Quests</button></div>
+<section class='quest-category' data-quest-category='legacy'><div class='quest-grid'><article class='panel quest-card'><span class='status-label'>Foundational</span><h2>Foundational Legacy Quests</h2><p>Complete onboarding activities required for Warrior referral activation.</p><p class='muted'>The official quest catalog has not been published yet.</p><button class='button button-gold' type='button' data-auth>Become a Warrior</button></article><article class='panel quest-card'><span class='status-label'>Optional</span><h2>Optional Legacy Quests</h2><p>Discover one-time activities that remain available until completed.</p><p class='muted'>Verified completion and approved rewards will be managed by the backend.</p></article></div><section class='panel community-welcome'><h2>Community Welcome</h2><p>Get to know our mission, advocacy, music and community.</p><div class='welcome-links'><a class='button button-outline' href='https://facebook.com/BabyLeamOfficial' target='_blank' rel='noopener noreferrer'>Baby Leam Facebook</a><a class='button button-outline' href='https://www.facebook.com/GentleWarriorOfficial' target='_blank' rel='noopener noreferrer'>Gentle Warrior Facebook</a><a class='button button-outline' href='https://open.spotify.com/album/438CnMtDfkQmC8860coayj' target='_blank' rel='noopener noreferrer'>Gentle Warrior Spotify</a><a class='button button-outline' href='https://www.youtube.com/@OfficialGentleWarrior' target='_blank' rel='noopener noreferrer'>Gentle Warrior YouTube</a></div><p class='muted'>Following, liking and subscribing are voluntary and are not required for registration, quest rewards or referral activation.</p></section></section>
+<section class='quest-category' data-quest-category='daily' hidden><article class='panel quest-empty'><h2>Daily Quests</h2><p>No daily quest catalog has been published yet.</p></article></section>
+<section class='quest-category' data-quest-category='weekly' hidden><article class='panel quest-empty'><h2>Weekly Quests</h2><p>No weekly quest catalog has been published yet.</p></article></section>
+<section class='quest-category' data-quest-category='epic' hidden><article class='panel quest-empty'><h2>Epic Quests</h2><p>No epic quest catalog has been published yet.</p></article></section>
+</section>
+<section class='hub-view' id='hall' data-view='hall' hidden>
+<a class='button button-outline back-link' href='#overview'>Back to Overview</a>
+<h1>Hall of Warriors</h1><p class='quest-intro'>Celebrate the community's progression through verified Warrior XP.</p><div class='quest-tabs hall-tabs' aria-label='Leaderboard period'><button type='button' class='quest-tab' data-hall-tab='weekly' aria-pressed='true'>Weekly Rankings</button><button type='button' class='quest-tab' data-hall-tab='all-time' aria-pressed='false'>All-Time Rankings</button></div><section class='panel hall-period' data-hall-period='weekly'><div class='section-heading'><h2>Weekly Warrior XP Rankings</h2><span class='status-label'>Not connected</span></div><div class='leaderboard-scroll'><table class='leaderboard-table'><thead><tr><th scope='col'>Position</th><th scope='col'>Warrior</th><th scope='col'>Level</th><th scope='col'>Warrior Rank</th><th scope='col'>Weekly XP</th></tr></thead><tbody><tr><td colspan='5' class='leaderboard-empty'><strong>Rankings are not available yet</strong><p>Verified Warrior XP rankings will appear once the leaderboard service is connected.</p></td></tr></tbody></table></div></section><section class='panel hall-period' data-hall-period='all-time' hidden><div class='section-heading'><h2>All-Time Warrior XP Rankings</h2><span class='status-label'>Not connected</span></div><div class='leaderboard-scroll'><table class='leaderboard-table'><thead><tr><th scope='col'>Position</th><th scope='col'>Warrior</th><th scope='col'>Level</th><th scope='col'>Warrior Rank</th><th scope='col'>Total XP</th></tr></thead><tbody><tr><td colspan='5' class='leaderboard-empty'><strong>Rankings are not available yet</strong><p>Verified Warrior XP rankings will appear once the leaderboard service is connected.</p></td></tr></tbody></table></div></section><p class='hall-notice muted'>Hall of Warriors uses verified Warrior XP. Individual game scores and permanent Warrior Numbers are separate from competitive ranking positions.</p>
+</section>
+<section class='hub-view' id='profile' data-view='profile' hidden>
+<a class='button button-outline back-link' href='#overview'>Back to Overview</a>
+<h1>Warrior Profile</h1>
+<p class='profile-preview-notice'>Guest preview — create your account to unlock your personal Warrior identity.</p>
+<section class='profile-header-card'>
+<img class='profile-banner-art' src='../assets/gaming/profile-banners/default-warrior-profile-banner.webp' alt=''>
+<div class='profile-identity-row'>
+<div class='avatar-stack'><img class='profile-avatar-art' src='../assets/gaming/avatars/default-warrior-avatar.png' alt='Default Warrior avatar'><img class='profile-frame-art' src='../assets/gaming/profile-frames/default-warrior-profile-frame.png' alt=''></div>
+<div class='profile-identity-text'><span class='status-label'>Guest Preview</span><h2>Future Warrior</h2><p>Your Warrior Number has not been assigned.</p></div>
+<div class='profile-starting-rank'><img src='../assets/gaming/ranks/rank-01-little-warrior.png' alt='Little Warrior rank badge'><div><span class='muted'>Starting Rank Preview</span><h3>Little Warrior</h3><strong>Warrior Level 1</strong></div></div>
+</div>
+</section>
+<div class='profile-layout'>
+<section class='panel profile-id-panel'><div class='section-heading'><h2>Warrior ID Card</h2><span class='status-label'>Preview</span></div><div class='warrior-id-preview'><img class='warrior-id-art' src='../assets/gaming/warrior-id/warrior-id-card.png' alt='Official Warrior ID Card design template'>
+<img class='id-card-avatar' id='card-avatar' src='../assets/gaming/avatars/default-warrior-avatar.png' alt='Preview Warrior avatar'>
+<span class='id-card-field id-card-name' id='card-warrior-name'>Future Warrior</span>
+<span class='id-card-field id-card-number' id='card-warrior-number'>Not assigned</span>
+<span class='id-card-field id-card-level' id='card-warrior-level'>1</span>
+<span class='id-card-field id-card-rank' id='card-warrior-rank'>Little Warrior</span>
+<span class='id-card-field id-card-date' id='card-member-since'>—</span>
+<img class='id-card-rank-badge' id='card-rank-badge' src='../assets/gaming/ranks/rank-01-little-warrior.png' alt='Starting rank preview'></div><button class='button button-outline id-viewer-trigger' type='button' data-expand-id aria-haspopup='dialog'>View Full Size</button><p class='muted'>Your personal Warrior ID Card will be generated after successful registration.</p></section>
+<section class='panel profile-details-panel'><h2>Warrior Identity</h2><dl class='identity-details'><div><dt>Warrior ID</dt><dd>Not assigned</dd></div><div><dt>Warrior Number</dt><dd>Not assigned</dd></div><div><dt>Account Status</dt><dd>Guest</dd></div><div><dt>Member Since</dt><dd>Not registered</dd></div></dl><button class='button button-gold' type='button' data-auth>Become a Warrior</button></section>
+</div>
+<section class='panel performance-panel'><div class='section-heading'><h2>Warrior Performance</h2><span class='status-label'>Guest Preview</span></div><h3 class='performance-heading'>Hall of Warriors</h3><div class='stats-grid'><article class='stat-card'><span class='stat-label'>Weekly Position</span><strong class='stat-value' id='profile-weekly-position'>—</strong></article><article class='stat-card'><span class='stat-label'>All-Time Position</span><strong class='stat-value' id='profile-all-time-position'>—</strong></article><article class='stat-card'><span class='stat-label'>Total Warrior XP</span><strong class='stat-value' id='profile-total-xp'>—</strong></article></div><h3 class='performance-heading'>Individual Game Performance</h3><div class='leaderboard-scroll'><table class='leaderboard-table game-performance-table'><thead><tr><th scope='col'>Game</th><th scope='col'>Weekly Position</th><th scope='col'>All-Time Position</th><th scope='col'>Best Score</th></tr></thead><tbody><tr data-game-id='memory-game'><th scope='row'>Memory Game</th><td data-metric='weekly-position'>—</td><td data-metric='all-time-position'>—</td><td data-metric='best-score'>—</td></tr>
+<tr data-game-id='heart-defender'><th scope='row'>Heart Defender</th><td data-metric='weekly-position'>—</td><td data-metric='all-time-position'>—</td><td data-metric='best-score'>—</td></tr>
+<tr data-game-id='pillar-match'><th scope='row'>Pillar Match</th><td data-metric='weekly-position'>—</td><td data-metric='all-time-position'>—</td><td data-metric='best-score'>—</td></tr>
+<tr data-game-id='cp-myths-quiz'><th scope='row'>CP Myths Quiz</th><td data-metric='weekly-position'>—</td><td data-metric='all-time-position'>—</td><td data-metric='best-score'>—</td></tr></tbody></table></div><p class='muted'>Personal statistics will appear after secure game progression and leaderboard integration. Existing legacy scores are not imported.</p></section>
+<section class='panel collection-panel'><div class='section-heading'><h2>Warrior Collection</h2><span class='status-label'>Guest Preview</span></div><p class='muted'>Explore the achievements available throughout your Warrior journey. No badges have been earned by this guest account.</p><h3 class='collection-heading'>Warrior Rank Badges</h3><div class='collection-grid'><article class='collection-card' data-state='not-earned'><img src='../assets/gaming/ranks/rank-01-little-warrior.png' alt='Little Warrior' loading='lazy'><h3>Little Warrior</h3><p>Levels 1-9</p><span class='collection-status'>Not earned</span></article>
+<article class='collection-card' data-state='not-earned'><img src='../assets/gaming/ranks/rank-02-brave-warrior.png' alt='Brave Warrior' loading='lazy'><h3>Brave Warrior</h3><p>Levels 10-19</p><span class='collection-status'>Not earned</span></article>
+<article class='collection-card' data-state='not-earned'><img src='../assets/gaming/ranks/rank-03-heart-guardian.png' alt='Heart Guardian' loading='lazy'><h3>Heart Guardian</h3><p>Levels 20-29</p><span class='collection-status'>Not earned</span></article>
+<article class='collection-card' data-state='not-earned'><img src='../assets/gaming/ranks/rank-04-emerald-guardian.png' alt='Emerald Guardian' loading='lazy'><h3>Emerald Guardian</h3><p>Levels 30-39</p><span class='collection-status'>Not earned</span></article>
+<article class='collection-card' data-state='not-earned'><img src='../assets/gaming/ranks/rank-05-golden-protector.png' alt='Golden Protector' loading='lazy'><h3>Golden Protector</h3><p>Levels 40-49</p><span class='collection-status'>Not earned</span></article>
+<article class='collection-card' data-state='not-earned'><img src='../assets/gaming/ranks/rank-06-diamond-protector.png' alt='Diamond Protector' loading='lazy'><h3>Diamond Protector</h3><p>Levels 50-69</p><span class='collection-status'>Not earned</span></article>
+<article class='collection-card' data-state='not-earned'><img src='../assets/gaming/ranks/rank-07-legendary-warrior.png' alt='Legendary Warrior' loading='lazy'><h3>Legendary Warrior</h3><p>Levels 70-89</p><span class='collection-status'>Not earned</span></article>
+<article class='collection-card' data-state='not-earned'><img src='../assets/gaming/ranks/rank-08-eternal-guardian.png' alt='Eternal Guardian' loading='lazy'><h3>Eternal Guardian</h3><p>Levels 90-99</p><span class='collection-status'>Not earned</span></article>
+<article class='collection-card' data-state='not-earned'><img src='../assets/gaming/ranks/rank-09-gentle-warrior.png' alt='Gentle Warrior' loading='lazy'><h3>Gentle Warrior</h3><p>Levels 100+</p><span class='collection-status'>Not earned</span></article></div><h3 class='collection-heading'>Guardian Medallions</h3><div class='collection-grid'><article class='collection-card' data-state='not-earned'><img src='../assets/gaming/badges/founding-guardian.png' alt='Founding Guardian' loading='lazy'><h3>Founding Guardian</h3><p>Verified Year 1 supporters</p><span class='collection-status'>Not earned</span></article>
+<article class='collection-card' data-state='not-earned'><img src='../assets/gaming/badges/genesis-warrior.png' alt='Genesis Warrior' loading='lazy'><h3>Genesis Warrior</h3><p>Authorized early-access registration</p><span class='collection-status'>Not earned</span></article>
+<article class='collection-card' data-state='not-earned'><img src='../assets/gaming/badges/emerald-holder.png' alt='Emerald Holder' loading='lazy'><h3>Emerald Holder</h3><p>Verified 100,000 GWAR holding</p><span class='collection-status'>Not earned</span></article>
+<article class='collection-card' data-state='not-earned'><img src='../assets/gaming/badges/flame-keeper.png' alt='Flame Keeper' loading='lazy'><h3>Flame Keeper</h3><p>Verified eligible Burning Well participation</p><span class='collection-status'>Not earned</span></article>
+<article class='collection-card' data-state='not-earned'><img src='../assets/gaming/badges/guardian-of-hope.png' alt='Guardian of Hope' loading='lazy'><h3>Guardian of Hope</h3><p>Verified advocacy or community contribution</p><span class='collection-status'>Not earned</span></article>
+<article class='collection-card' data-state='not-earned'><img src='../assets/gaming/badges/guardian-of-generosity.png' alt='Guardian of Generosity' loading='lazy'><h3>Guardian of Generosity</h3><p>Verified sponsor or donor contribution</p><span class='collection-status'>Not earned</span></article></div></section>
+<section class='panel referral-panel'><div class='section-heading'><h2>Warrior Referrals</h2><span class='status-label'>Not activated</span></div><p>Invite fellow Warriors and grow our community together.</p><div class='referral-layout'><div class='referral-code-box'><span class='muted'>Your Referral Code</span><strong id='warrior-referral-code'>Not assigned</strong><p>Register your Warrior account to access your referral tools.</p><button class='button button-gold' type='button' data-auth>Become a Warrior</button></div><div class='referral-requirements'><h3>Activate Warrior Referrals</h3><ol><li>Complete your Warrior registration.</li><li>Complete the required foundational Legacy Quests.</li><li>Your direct recruits must also complete their required Legacy Quests.</li></ol><a class='button button-outline' href='#quests'>Explore Legacy Quests</a></div></div><div class='stats-grid referral-stats'><article class='stat-card'><span class='stat-label'>Direct Recruits</span><strong class='stat-value'>—</strong></article><article class='stat-card'><span class='stat-label'>Active Referrals</span><strong class='stat-value'>—</strong></article><article class='stat-card'><span class='stat-label'>Referral Warrior Gems</span><strong class='stat-value'>—</strong></article></div><p class='muted'>Referral codes do not bypass early-access invitation requirements. Rewards depend on verified eligibility and approved program rules.</p></section>
+</section>
+<section class='hub-view' id='gaming' data-view='gaming' hidden>
+<a class='button button-outline back-link' href='#overview'>Back to Overview</a>
+<h1>Gaming Hub</h1><div class='panel'><h2>Gentle Warrior Games</h2><p>Game lobbies and unified player progression will be integrated in Phase 2.</p><a class='button button-outline' href='../gaming-hub/'>Open Gaming Hub</a></div>
+</section>
+</main>
+<footer class='site-footer'><p>Gentle Warrior — Real Utility. Real Purpose. Real Impact.</p><a href='../'>Official Website</a></footer>
+<dialog class='id-viewer-dialog' id='id-viewer-dialog' aria-labelledby='id-viewer-title'><div class='id-viewer-header'><h2 id='id-viewer-title'>Warrior ID Card</h2><form method='dialog'><button class='button button-outline' type='submit'>Close</button></form></div><p class='muted'>Scroll the card horizontally or rotate your device for a larger view.</p><div class='id-viewer-scroll' id='id-viewer-content'></div></dialog>
+<dialog class='auth-dialog' id='auth-dialog'><form method='dialog'><button class='dialog-close' aria-label='Close'>Close</button></form><h2>Welcome, Warrior</h2><p>Authentication and registration will be enabled in Phase 1B.2D.</p><button class='button button-gold' disabled>Continue with Facebook</button><button class='button button-outline' disabled>Continue with Google</button></dialog>
+<script type='module' src='./js/community-hub.js'></script>
+</body>
+</html>
