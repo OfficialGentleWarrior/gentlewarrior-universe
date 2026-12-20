@@ -1,0 +1,16 @@
+# Internal documentation
+/docs/
+/docs-private/
+
+# Private Community Hub development
+/community-hub-backend/
+
+# Generated website preview
+/_site/
+
+# Local dependencies and credentials
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
